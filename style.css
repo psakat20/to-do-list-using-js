@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: lightgray;
+    display: grid;
+    place-content: center;
+}
+.container{
+    width: 400px;
+    padding: 15px 20px;
+    background: whitesmoke;
+    border-radius: 5px;
+    box-shadow: 2px 3px 5px gray;
+}
+.container .title{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.container .title i{
+    font-size: 1.1em;
+    padding-top: 4px;
+    background: linear-gradient(210deg,blueviolet,purple);
+    color: transparent;
+    background-clip: text;
+}
+.container .title h2{
+    font-size: 1.1em;
+    background: linear-gradient(210deg,purple,blueviolet);
+    color: transparent;
+    background-clip: text;
+}
+.container .input-field{
+    width: 100%;
+    margin-bottom: 12px;
+    border: 2px solid blueviolet;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    overflow: hidden;
+    gap: 0;
+}
+.container .input-field input{
+    width: 70%;
+    padding: 6px 10px;
+    border: none;
+    outline: none;
+}
+.container .input-field button{
+    width: 30%;
+    padding: 6px;
+    border: 2px solid blueviolet;
+    background: blueviolet;
+    color: white;
+    cursor: pointer;
+    outline: none;
+}
+.container .list-items{
+    width: 100%;
+    max-height: 350px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 8px;
+}
+.container .list-items .task{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all ease-in 0.2s;
+    font-size: 0.9em;
+    padding: 5px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+   }
+.container .list-items .task:hover{
+    background: rgba(144, 53, 229, 0.315)
+}
+.container .list-items .task.checked p{
+    text-decoration: line-through;
+    color: gray;
+}
+.container .list-items .task .task-details{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 8px;
+    
+}
+.container .list-items .disabled{
+    font-weight: 200;
+    color: gray;
+    
+}
